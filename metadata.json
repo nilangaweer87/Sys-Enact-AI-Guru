@@ -1,0 +1,7 @@
+{
+  "name": "Sys Enact - AI Guru",
+  "description": "A T24 Training & Support Assistant for Cargills Bank staff.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
